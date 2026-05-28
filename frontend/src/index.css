@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Small reset to avoid default body margins creating gaps under fixed navbar */
+:root {
+  --nav-height: 5rem; /* used by App as visual reference */
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 15s ease infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); opacity: 0.4; }
+  50% { transform: translateY(-20px); opacity: 1; }
+  100% { transform: translateY(0px); opacity: 0.4; }
+}
+.animate-float {
+  animation: float linear infinite;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceCard {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+.animate-bounceCard {
+  animation: bounceCard 1.5s ease-in-out infinite;
+}
